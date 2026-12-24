@@ -1,0 +1,6 @@
+{
+  "name": "TypingWorld",
+  "description": "Test. Improve. Compete. An all-in-one typing platform with real-time tests, smart weak-key practice, multiplayer races, leaderboards, daily challenges, AI coaching, and Pro subscriptions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
